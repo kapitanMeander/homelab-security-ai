@@ -24,7 +24,6 @@ Plan jest w [ROADMAP.md](ROADMAP.md).
 
 | Tydzień | Wpis | Najważniejszy wniosek |
 |---|---|---|
-| Start | [10/34 na pierwszym teście](dziennik/tydzien-00-start.md) | Najpierw sieci, potem reszta |
 
 ## Zasady
 
