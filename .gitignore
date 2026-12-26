@@ -1,0 +1,10 @@
+wpisy-do-uzupelnienia/
+.env
+*.key
+*.pem
+id_*
+*.pcap
+*.pcapng
+__pycache__/
+.venv/
+.ipynb_checkpoints/
