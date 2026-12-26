@@ -18,10 +18,6 @@ flowchart LR
 - Laptop z Linuxem, 24 GB RAM
 - Niezarządzalny switch
 
-## Punkt startowy (grudzień 2026)
-
-Test diagnostyczny: **10/34**. Najsłabiej sieci (0/8), najlepiej cyberbezpieczeństwo (6/8). Ten sam test powtórzę pod koniec kwietnia 2027.
-
 ## Dziennik
 
 Plan jest w [ROADMAP.md](ROADMAP.md).
